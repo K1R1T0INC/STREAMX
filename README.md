@@ -6,9 +6,9 @@ High-performance Android streaming & offline playback client with optical Liquid
 
 Grab the latest Android installation `.apk` files directly from [Releases](https://github.com/K1R1T0INC/STREAMX/releases/latest):
 
-- **`StreamX-v1.2.2-arm64-v8a.apk`** — Recommended for modern 64-bit Android phones
-- **`StreamX-v1.2.2-armeabi-v7a.apk`** — Legacy 32-bit ARM Android devices
-- **`StreamX-v1.2.2-universal.apk`** — Universal APK supporting all CPU architectures
+- **`StreamX-v1.2.3-arm64-v8a.apk`** — Recommended for modern 64-bit Android phones
+- **`StreamX-v1.2.3-armeabi-v7a.apk`** — Legacy 32-bit ARM Android devices
+- **`StreamX-v1.2.3-universal.apk`** — Universal APK supporting all CPU architectures
 
 ## In-App Auto Update
 
