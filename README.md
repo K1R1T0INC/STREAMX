@@ -2,7 +2,7 @@
 
 Android streaming app for movies, shows, and anime.
 
-## Latest Update (v1.3.7)
+## Latest Update (v1.3.8)
 
 - UI updated
 - Bug fixed
@@ -11,6 +11,6 @@ Android streaming app for movies, shows, and anime.
 
 Get the latest APK from [Releases](https://github.com/K1R1T0INC/STREAMX/releases/latest):
 
-- `StreamX-v1.3.7-arm64-v8a.apk`
-- `StreamX-v1.3.7-armeabi-v7a.apk`
-- `StreamX-v1.3.7-universal.apk`
+- `StreamX-v1.3.8-arm64-v8a.apk`
+- `StreamX-v1.3.8-armeabi-v7a.apk`
+- `StreamX-v1.3.8-universal.apk`
